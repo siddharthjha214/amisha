@@ -1,16 +1,27 @@
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Section } from './ui/Section';
 import { Briefcase, Globe, Users, Target, Heart, CheckCircle } from 'lucide-react';
 
 export const About: React.FC = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   const experiences = [
     {
-      role: 'Senior HR Recruiter',
+      role: 'Account Manager',
+      company: 'NxtJob.ai',
+      period: 'Jul 2026 – Present',
+      location: 'India',
+      desc: 'Focusing on client success, strategic account management, and providing premium recruitment solutions.'
+    },
+    {
+      role: 'Senior Human Resources Recruiter',
       company: 'Upstaff',
-      period: '2024 – Present',
+      period: 'Oct 2024 – Jul 2026',
       location: 'Ontario, Canada',
-      desc: 'Leading internal recruitment, full-cycle hiring, and talent strategy.'
+      desc: 'Architected full-cycle recruitment strategies across Canada. Partnered with key stakeholders to deliver precision hiring and tailored talent solutions.'
     },
     {
       role: 'Senior Recruiter',

@@ -105,7 +105,7 @@ export const Home: React.FC<HomeProps> = ({ setPage }) => {
             {/* Current Role - Magnetic Strip */}
             <div className="mt-8 md:mt-12 animate-fade-in-up opacity-0" style={{animationDelay: '0.9s'}}>
                 <a 
-                    href="https://upstaff.ca" 
+                    href="https://www.linkedin.com/company/nxtjob-ai/" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="group relative inline-flex items-center gap-6 px-10 py-5 bg-white/50 dark:bg-white/5 backdrop-blur-xl border border-gray-200 dark:border-white/10 rounded-full hover:border-lux-gold/50 transition-all duration-500 hover:scale-105 hover:shadow-[0_0_40px_-10px_rgba(212,175,55,0.3)]"
@@ -113,7 +113,7 @@ export const Home: React.FC<HomeProps> = ({ setPage }) => {
                     <div className="flex flex-col items-start text-left">
                         <span className="text-[10px] uppercase tracking-widest text-gray-400 font-sans mb-1">Current Role</span>
                         <span className="text-xl md:text-2xl font-serif text-lux-black dark:text-white group-hover:text-lux-gold transition-colors">
-                            Senior HR Recruiter @ Upstaff
+                            Account Manager @ NxtJob.ai
                         </span>
                     </div>
                     <div className="w-12 h-12 rounded-full bg-lux-black dark:bg-white text-white dark:text-lux-black flex items-center justify-center group-hover:rotate-45 transition-transform duration-500">
